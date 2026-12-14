@@ -1,0 +1,70 @@
+{
+  "forecast_test_FY2026": {
+    "electric": {
+      "Seasonal naive (same day last week)": {
+        "MAE": 149.7,
+        "MAPE_%": 17.4,
+        "R2": 0.818
+      },
+      "Ridge regression": {
+        "MAE": 104.4,
+        "MAPE_%": 15.8,
+        "R2": 0.936
+      },
+      "Gradient boosting": {
+        "MAE": 58.3,
+        "MAPE_%": 6.4,
+        "R2": 0.978
+      }
+    },
+    "steam": {
+      "Seasonal naive (same day last week)": {
+        "MAE": 319.3,
+        "MAPE_%": 30.5,
+        "R2": 0.834
+      },
+      "Ridge regression": {
+        "MAE": 233.1,
+        "MAPE_%": 43.6,
+        "R2": 0.934
+      },
+      "Gradient boosting": {
+        "MAE": 85.3,
+        "MAPE_%": 7.6,
+        "R2": 0.987
+      }
+    },
+    "water": {
+      "Seasonal naive (same day last week)": {
+        "MAE": 16.4,
+        "MAPE_%": 15.7,
+        "R2": 0.859
+      },
+      "Ridge regression": {
+        "MAE": 12.3,
+        "MAPE_%": 15.0,
+        "R2": 0.942
+      },
+      "Gradient boosting": {
+        "MAE": 6.9,
+        "MAPE_%": 6.2,
+        "R2": 0.981
+      }
+    }
+  },
+  "anomaly_detection_test_FY2026": {
+    "Forecast residual (z > 3)": {
+      "precision": 0.431,
+      "recall": 0.637,
+      "f1": 0.514
+    },
+    "Isolation Forest": {
+      "precision": 0.253,
+      "recall": 0.491,
+      "f1": 0.334
+    },
+    "Leak events caught (residual method)": "25 of 29"
+  },
+  "rows": 65760,
+  "buildings": 20
+}

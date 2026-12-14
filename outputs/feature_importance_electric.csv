@@ -1,0 +1,17 @@
+,importance
+roll_mean_7,0.57
+sqft_k,0.18
+in_session,0.17
+avg_temp_f,0.1
+is_weekend,0.09
+type_lab,0.03
+cdd,0.01
+lag_7,0.01
+lag_1,0.01
+month,0.0
+type_residential,0.0
+type_admin,0.0
+roll_std_7,0.0
+hdd,0.0
+type_academic,0.0
+dow,0.0
